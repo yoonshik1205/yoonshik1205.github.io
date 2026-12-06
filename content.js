@@ -7,10 +7,10 @@ const site = {
   photoAlt: "Personal portrait",
   contact: [
     { label: "Email", text: "yoonshik [at] snu.ac.kr" },
-    // { label: "Scholar", text: "Profile", url: "https://scholar.google.com/..." },
+    { label: "Google Scholar", text: "Profile", url: "https://scholar.google.com/citations?user=v18-YaEAAAAJ" },
   ],
   about: [
-    "I am Yoonshik Kim, an undergraduate student in Computer Science and Engineering at Seoul National University. I previously worked for two years as an AI scientist at Maum.AI, where I conducted research on vision-language-action models for real-world mobile robots.",
+    "Hi! I'm Yoonshik Kim, an undergraduate student in Computer Science and Engineering at Seoul National University. I previously worked for two years as an AI scientist at Maum.AI, where I conducted research on vision-language-action models for real-world mobile robots.",
     "My primary research interests lie in robot learning, particularly in how learned robotic systems can operate reliably under uncertain and changing real-world conditions. More broadly, I am interested in developing robotic capabilities that enrich human life and enable people to accomplish things that would otherwise be difficult or impossible.",
   ],
   pages: [

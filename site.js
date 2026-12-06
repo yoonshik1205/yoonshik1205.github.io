@@ -28,7 +28,9 @@ if (name) {
   const contact = document.getElementById("contact");
   site.contact.forEach((item) => {
     const line = document.createElement("li");
-    line.append(document.createTextNode(`${item.label}: `));
+    const label = document.createElement("strong");
+    label.textContent = `${item.label}: `;
+    line.append(label);
     if (item.url) {
       const link = document.createElement("a");
       link.href = item.url;
